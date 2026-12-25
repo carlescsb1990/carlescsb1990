@@ -33,5 +33,5 @@
 </p>
 
 <a href="https://github.com/TrainingView"><img src="assets/trainingview.svg" width="100%" alt="TrainingView: training platform for endurance athletes, coaches and clubs, with its own AI, SIKU."></a>
-<a href="https://www.linkedin.com/in/carles-siles/"><img src="assets/linkedin.svg" width="49.4%" alt="Let's connect on LinkedIn: in/carles-siles"></a>
-<a href="https://github.com/sponsors/carlescsb1990"><img src="assets/sponsor.svg" width="49.4%" align="right" alt="Back my work as a GitHub sponsor."></a>
+
+<p align="center"><a href="https://www.linkedin.com/in/carles-siles/"><img src="assets/linkedin.svg" width="49%" alt="Let's connect on LinkedIn: in/carles-siles"></a> <a href="https://github.com/sponsors/carlescsb1990"><img src="assets/sponsor.svg" width="49%" alt="Back my work as a GitHub sponsor."></a></p>
