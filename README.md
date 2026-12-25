@@ -1,14 +1,37 @@
-<h1>👋 Hi, I'm Carles!</h1>
-<br><center>Hola • Hello • Bonjour • Hallo • Ciao • Olá • 你好 • こんにちは • مرحباً • Привет • नमस्ते • 안녕하세요 • 你好 • สวัสดี • Halo.</center>
-<br><br>
-Connect with me on <a href="https://www.linkedin.com/in/carles-siles/">LINKEDIN</a> or <a href="https://instagram.com/carles.siles/">INSTAGRAM</a><br><br>
+<!--
 
+        .=========.
+       //         \\
+      ||           ||
+    .=================.
+    |                 |
+    |    PROTECTED    |      STOP RIGHT THERE.
+    |     README      |
+    |       (_)       |      This README is protected and cannot be copied.
+    |        |        |
+    '================='      Ctrl+C detected. Your IP, your browser history and
+                             your last 3 "fix: final final v2" commits have been
+                             reported to the README Police.
 
-<pre lang="text" class="notranslate"><code>
-🌞 Morning               ████░░░░░░░░░░░░░░░░░░░░░   15.72 % 
-🌆 Daytime               ████████░░░░░░░░░░░░░░░░░   33.04 % 
-🌃 Evening               █████████░░░░░░░░░░░░░░░░   36.83 % 
-🌙 Night                 ████░░░░░░░░░░░░░░░░░░░░░   14.41 % 
-</code></pre>
+    Copy attempts today:  1  (yes, you)
+    Copy protection:      100% real, trust me, I'm an engineer
+    Penalty:              centering a div, by hand, without flexbox
 
-🕑︎ Time Zone: Europe/Asia
+    Still here? Respect. Then say hi instead of stealing it:
+    https://www.linkedin.com/in/carles-siles/
+
+-->
+
+<a href="https://www.linkedin.com/in/carles-siles/"><picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-small.svg">
+  <img src="assets/hero.svg" width="100%" alt="Carles Siles builds AI platforms, web products, booking tools and data systems. Lead AI Engineer and Tech Advisor.">
+</picture></a>
+
+<p align="center">
+  <a href="https://github.com/sponsors/carlescsb1990"><img src="assets/button-sponsor.svg" height="42" alt="Sponsor"></a>
+  <a href="https://instagram.com/carles.siles/"><img src="assets/button-instagram.svg" height="42" alt="Instagram"></a>
+</p>
+
+<a href="https://github.com/TrainingView"><img src="assets/trainingview.svg" width="100%" alt="TrainingView: training platform for endurance athletes, coaches and clubs, with its own AI, SIKU."></a>
+<a href="https://www.linkedin.com/in/carles-siles/"><img src="assets/linkedin.svg" width="49.4%" alt="Let's connect on LinkedIn: in/carles-siles"></a>
+<a href="https://github.com/sponsors/carlescsb1990"><img src="assets/sponsor.svg" width="49.4%" align="right" alt="Back my work as a GitHub sponsor."></a>
